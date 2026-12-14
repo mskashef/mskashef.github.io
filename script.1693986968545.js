@@ -180,10 +180,11 @@ const cv = {
       },
       {
         title:
-          'UI Designer at <a target="_blank" href="https://www.farazbal.com/">Farazbal</a>',
+          '<a target="_blank" href="https://www.farazbal.com/">Farazbal</a> · UI Design Project',
         companyName: 'Farazbal',
         icon: 'assets/img/industrial/farazbal.png',
         date: 'May 2019',
+        status: 'Project-based',
         description:
           'Farazbal is an online website which introduces the products.',
         tasks: [
