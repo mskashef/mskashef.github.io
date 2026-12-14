@@ -1,3 +1,11 @@
+// Use the release version from the HTML for first-party images, too.
+function versionedAsset(path) {
+  const version = document.documentElement.dataset.assetVersion;
+  return version && typeof path === 'string' && path.startsWith('assets/')
+    ? `${path}${path.includes('?') ? '&' : '?'}v=${encodeURIComponent(version)}`
+    : path;
+}
+
 const cv = {
   summary: `I'm MSK, And I'm a Front End Developer. I'm Flexible against learning new concepts.
     In 2017, I chose my way, which was being a Front End developer. Then I started my self-learning process. I just played a lot with HTML, CSS and after a year, I started doing my first projects.
@@ -395,7 +403,7 @@ function getContacts() {
     return `<div class="contact">
           <!--<img
             class="contact-icon"
-            src="${icon}"
+            src="${versionedAsset(icon)}"
             alt="${title}"
           /> -->
           ${icon}
@@ -438,7 +446,7 @@ function getIndastrials() {
     return `<div class="card">
           <img
             class="industrial-card-icon"
-            src="${icon}"
+            src="${versionedAsset(icon)}"
             alt="${companyName}"
           />
           <div>
@@ -476,7 +484,7 @@ function getAcademics() {
     return `<div class="card">
         <img
           class="industrial-card-icon"
-          src="${icon}"
+          src="${versionedAsset(icon)}"
           alt="Logo"
         />
         <div>
@@ -510,7 +518,7 @@ function getCertificates() {
     return `<div class="card">
       <img
         class="industrial-card-icon"
-        src="${icon}"
+        src="${versionedAsset(icon)}"
         alt=""
       />
       <div>
@@ -560,7 +568,7 @@ function getOpensourceProjects() {
     return `<div class="card">
             <img
               class="industrial-card-icon"
-              src="${icon}"
+              src="${versionedAsset(icon)}"
               alt=""
             />
             <div>
@@ -610,7 +618,7 @@ function getSampleWorks() {
       <a href="${src}" target="_blank">
       <img
         class="samplework-screenshot"
-        src="${src}"
+        src="${versionedAsset(src)}"
         alt="${title}"
       />
       </a>
@@ -639,7 +647,7 @@ function getEducations() {
     return `<div class="card">
     <img
       class="industrial-card-icon"
-      src="${icon}"
+      src="${versionedAsset(icon)}"
       alt=""
     />
     <div>

@@ -1,5 +1,9 @@
+---
+layout: null
+---
+{% assign build_time = site.time | date: '%s' %}{% assign asset_version = site.github.build_revision | default: build_time | slice: 0, 12 %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-asset-version="{{ asset_version }}">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -12,7 +16,7 @@
       integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="styles.1693986968545.css" />
+    <link rel="stylesheet" href="styles.1693986968545.css?v={{ asset_version }}" />
   </head>
   <body>
     <article class="cv container">
@@ -91,6 +95,6 @@
       integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
       crossorigin="anonymous"
     ></script>
-    <script src="script.1693986968545.js"></script>
+    <script src="script.1693986968545.js?v={{ asset_version }}"></script>
   </body>
 </html>

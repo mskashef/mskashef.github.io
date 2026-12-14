@@ -1,3 +1,7 @@
+---
+layout: null
+---
+{% assign build_time = site.time | date: '%s' %}{% assign asset_version = site.github.build_revision | default: build_time | slice: 0, 12 %}
 @import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.0/font/bootstrap-icons.css');
 
 * {
@@ -63,7 +67,7 @@ body {
 .profile-pic-wrapper {
   margin: 0;
   min-height: 350px;
-  background-image: url(./assets/img/profile-pic.jpg);
+  background-image: url(./assets/img/profile-pic.jpg?v={{ asset_version }});
   min-width: 220px;
   max-width: 300px;
   background-size: cover;
