@@ -158,6 +158,19 @@ const cv = {
         ],
       },
       {
+        title: 'Changelly · Frontend Project',
+        companyName: 'Changelly',
+        icon: 'assets/img/industrial/changelly.png',
+        date: 'May 2020 - Jul 2020',
+        status: 'Project-based',
+        description: 'Frontend project for a cryptocurrency storefront.',
+        tasks: [
+          `Built the homepage.`,
+          `Developed a custom chart library using SVG and JavaScript.`,
+        ],
+        tags: ['JS', 'SVG', 'HTML', 'CSS'],
+      },
+      {
         title:
           'UI Designer at <a target="_blank" href="https://www.farazbal.com/">Farazbal</a>',
         companyName: 'Farazbal',
