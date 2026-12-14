@@ -98,8 +98,8 @@ const cv = {
           'Co-founder of <a target="_blank" href="https://naarang.com/">Naarang</a>',
         companyName: 'Naarang',
         icon: 'assets/img/industrial/naarang.svg',
-        date: 'May 2021 - Present',
-        description: 'Naarang is an online menu for cafes and restaurants.',
+        date: 'Started May 2021 (approx. 1–1.5 years)',
+        description: 'Naarang was an online menu platform for cafés and restaurants. The project was later discontinued.',
         tasks: [
           `Developed a WebApp for the clients wich gives the clients the ability to check the menu out and see the product`,
           `Developed a dashboard WebApp for cafe/restaurants admins which gives ability to manage the procducts, places, categories, ...`,
