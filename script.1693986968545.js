@@ -301,25 +301,6 @@ const cv = {
       link: 'Link: <a href="https://github.com/mskashef/HTML-5-Snake-Game" target="_blank">https://github.com/mskashef/HTML-5-Snake-Game</a>',
     },
     {
-      title: 'HiChat',
-      tags: [
-        'React',
-        'Redux',
-        'SASS',
-        'ES6',
-        'JavaScript',
-        'HTML5',
-        'CSS3',
-        'NodeJs',
-        'MQTT',
-        'Adobe XD',
-      ],
-      icon: 'assets/img/opensource-projects/hichat.svg',
-      date: 'Dec 2019',
-      description: `A messenger web application`,
-      link: 'Link: Is being developed... (Screenshot is available in my Sample Works part in this CV.',
-    },
-    {
       title: 'Happy Programmers Day Animation',
       tags: ['JavaScript', 'HTML5', 'CSS3'],
       icon: 'assets/img/opensource-projects/happy-programmers-day.png',
@@ -376,11 +357,6 @@ const cv = {
       src: 'assets/img/sampleworksScreenshots/hpd.png',
       tags: ['HTML', 'CSS', 'JavaScript'],
       demoLink: 'https://happy-programers-day-animation.netlify.app/',
-    },
-    {
-      title: 'HiChat',
-      src: 'assets/img/sampleworksScreenshots/hichat.png',
-      tags: ['ReactJs', 'HTML', 'SASS', 'Adobe XD', 'JavaScript'],
     },
     {
       title: '30Bime',
