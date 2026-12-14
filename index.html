@@ -43,11 +43,21 @@ layout: null
 
     <section class="section" aria-labelledby="skills">
       <h2 id="skills">Technical Skills</h2>
-      <dl class="skills">
-        <div><dt>Frontend</dt><dd>JavaScript, TypeScript, React, Next.js, HTML, CSS, Sass</dd></div>
-        <div><dt>Tools &amp; Libraries</dt><dd>Git, Webpack, MobX, Redux, jQuery, Adobe XD</dd></div>
-        <div><dt>Additional</dt><dd>Node.js, Express, Java, Arduino. Familiar with C, PHP, and JavaFX.</dd></div>
-      </dl>
+      <div class="skill-grid">
+        <div class="skill-card skill-core">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></span>Frontend</h3>
+          <ul class="skill-chips"><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>HTML</li><li>CSS</li><li>Sass</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5v-2a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3.5 12h17M10 12v2h4v-2"/></svg></span>Tools &amp; Libraries</h3>
+          <ul class="skill-chips"><li>Git</li><li>Webpack</li><li>MobX</li><li>Redux</li><li>jQuery</li><li>Adobe XD</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3><span class="skill-icon"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v5m0 8v5M3 12h5m8 0h5M5.6 5.6l2.9 2.9m7 7 2.9 2.9m0-12.8-2.9 2.9m-7 7-2.9 2.9"/><circle cx="12" cy="12" r="2"/></svg></span>Additional</h3>
+          <ul class="skill-chips"><li>Node.js</li><li>Express</li><li>Java</li><li>Arduino</li></ul>
+          <div class="skill-familiar"><span>Familiar with</span><ul class="skill-chips" aria-label="Familiar with"><li>C</li><li>PHP</li><li>JavaFX</li></ul></div>
+        </div>
+      </div>
     </section>
 
     <section class="section" aria-labelledby="experience">
