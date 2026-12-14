@@ -159,19 +159,6 @@ const cv = {
       },
       {
         title:
-          'Frontend Developer at <a target="_blank" href="https://ex-changelly.com/">Changelly</a>',
-        companyName: 'Changelly',
-        icon: 'assets/img/industrial/changelly.png',
-        date: 'May 2020 - Jul 2020',
-        description: 'Changelly is an online cryptocurrency shop.',
-        tasks: [
-          `Developed a HomePage.`,
-          `Developed a custom chart library with SVG & JS.`,
-        ],
-        tags: ['JS', 'SVG', 'HTML', 'CSS'],
-      },
-      {
-        title:
           'UI Designer at <a target="_blank" href="https://www.farazbal.com/">Farazbal</a>',
         companyName: 'Farazbal',
         icon: 'assets/img/industrial/farazbal.png',
