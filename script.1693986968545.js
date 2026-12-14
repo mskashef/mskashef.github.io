@@ -98,8 +98,9 @@ const cv = {
           'Co-founder of <a target="_blank" href="https://naarang.com/">Naarang</a>',
         companyName: 'Naarang',
         icon: 'assets/img/industrial/naarang.svg',
-        date: 'Started May 2021 (approx. 1–1.5 years)',
-        description: 'Naarang was an online menu platform for cafés and restaurants. The project was later discontinued.',
+        date: 'May 2021 · About 12–18 months',
+        status: 'Discontinued',
+        description: 'Naarang was an online menu platform for cafés and restaurants.',
         tasks: [
           `Developed a WebApp for the clients wich gives the clients the ability to check the menu out and see the product`,
           `Developed a dashboard WebApp for cafe/restaurants admins which gives ability to manage the procducts, places, categories, ...`,
@@ -455,7 +456,8 @@ function getIndastrials() {
     date,
     description,
     tasks,
-    tags
+    tags,
+    status
   ) {
     return `<div class="card">
           <img
@@ -465,6 +467,7 @@ function getIndastrials() {
           />
           <div>
             <span class="card-title">${title}</span>
+            ${status ? `<span class="badge bg-secondary ms-1">${status}</span>` : ''}
             <br />
             <b>${date}</b>
             <div>
@@ -485,8 +488,8 @@ function getIndastrials() {
     <div class="sep-line"></div>
   </div>` +
     cv.experiences.industrial
-      .map(({ title, companyName, icon, date, description, tasks, tags }) =>
-        getIndustrial(title, companyName, icon, date, description, tasks, tags)
+      .map(({ title, companyName, icon, date, description, tasks, tags, status }) =>
+        getIndustrial(title, companyName, icon, date, description, tasks, tags, status)
       )
       .join('\n')
   );
